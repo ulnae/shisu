@@ -107,15 +107,6 @@ ${p.bio[0]}
 ::: info 了解更多
 左侧侧边栏第一项 **「诗人简介」** 为详细生平介绍，其后为本站收录的全部作品。
 :::
-
-## 作品列表
-
-${p.works
-  .map(
-    (w, i) =>
-      `### ${i + 1}. [${w.title}](./${w.id}.md)\n\n${esc(w.text[0] || '')}\n\n*${w.genre}*`
-  )
-  .join('\n\n')}
 `
     )
 
@@ -127,10 +118,6 @@ ${p.works
 > ${p.title} ｜ ${p.years} ｜ ${p.tags.join(' · ')}
 
 ${p.bio.map((para) => esc(para)).join('\n\n')}
-
-## 相关作品
-
-${p.works.map((w) => `- [${w.title}](./${w.id}.md)`).join('\n')}
 
 ---
 
