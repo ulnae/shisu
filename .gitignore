@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# 根目录临时验证产物（注意：docs/.vitepress/ 是配置目录，不能忽略）
+/.vitepress/
+
+# VitePress 构建产物与缓存
+docs/.vitepress/dist/
+docs/.vitepress/dist_*/
+docs/.vitepress/cache/
+
+# 无用空目录
+raw-data/
+
+# 工具内部数据
+.workbuddy/
+
+# 编辑器与系统文件
+*.log
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db

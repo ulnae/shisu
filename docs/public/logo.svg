@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#8b3a3a"/>
+  <rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#fbf9f4" stroke-width="1.5" opacity="0.85"/>
+  <text x="32" y="43" font-family="'Noto Serif SC','Songti SC',serif" font-size="36" font-weight="700" text-anchor="middle" fill="#fbf9f4">诗</text>
+</svg>
