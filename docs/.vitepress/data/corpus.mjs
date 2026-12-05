@@ -10,7 +10,6 @@
  */
 
 import xianqin from './dynasties/xianqin.mjs'
-import xianqinImport from './dynasties/xianqin-import.mjs'
 import hanwei from './dynasties/hanwei.mjs'
 import tang from './dynasties/tang.mjs'
 import song from './dynasties/song.mjs'
@@ -19,20 +18,7 @@ import ming from './dynasties/ming.mjs'
 import qing from './dynasties/qing.mjs'
 import jindai from './dynasties/jindai.mjs'
 
-// 将从公开数据集全量迁移的先秦作品并入先秦朝代：
-// merge=true 表示并入同名已有诗人（如屈原、《诗经》佚名），否则新增诗人条目。
-for (const entry of xianqinImport) {
-  if (entry.merge) {
-    const target = xianqin.poets.find((p) => p.id === entry.id)
-    if (target) {
-      target.works.push(...entry.works)
-      continue
-    }
-  }
-  const { merge, ...poet } = entry
-  xianqin.poets.push(poet)
-}
-
+// 先秦数据已统一为单文件 xianqin.mjs，节选均已处理为全文。
 export const dynasties = [
   xianqin,
   hanwei,

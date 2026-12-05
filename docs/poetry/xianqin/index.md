@@ -30,6 +30,6 @@
 
 ## 选读
 
-- **[离骚（节选）](/poetry/xianqin/qu-yuan/li-sao)** —— 屈原：帝高阳之苗裔兮，朕皇考曰伯庸。
-- **[九辩（节选）](/poetry/xianqin/song-yu/jiu-bian)** —— 宋玉：悲哉秋之为气也！
+- **[离骚](/poetry/xianqin/qu-yuan/li-sao)** —— 屈原：帝高阳之苗裔兮，朕皇考曰伯庸。
+- **[九辩](/poetry/xianqin/song-yu/jiu-bian)** —— 宋玉：悲哉，秋之为气也！萧瑟兮草木摇落而变衰。
 - **[周南 · 关雎](/poetry/xianqin/shi-jing-yi-min/guan-ju)** —— 《诗经》佚名：关关雎鸠，在河之洲。
