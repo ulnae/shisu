@@ -65,7 +65,14 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/favicon-32.png', sizes: '32x32' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#3c8772' }],
-    ['meta', { name: 'keywords', content: '诗词,古诗,唐诗,宋词,元曲,诗人,文学,古典文学' }]
+    ['meta', { name: 'keywords', content: '诗词,古诗,唐诗,宋词,元曲,诗人,文学,古典文学' }],
+    // 印章 Logo 为静态黑底白文，暗色模式下导航栏同为深色，需反色为白底黑文；
+    // favicon.svg 内置 prefers-color-scheme 媒体查询，标签页图标无需此处理
+    [
+      'style',
+      {},
+      '.dark img[src$="logo.svg"]{filter:invert(1)}'
+    ]
   ],
 
   themeConfig: {
