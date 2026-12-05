@@ -143,11 +143,7 @@ ${lines}
 ## 注释
 
 ${esc(w.notes)}
-
-## 赏析
-
-${esc(w.appreciation)}
-
+${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
 ---
 
 [← 返回 ${p.name} 主页](./index.md) ｜ [诗人简介](./biography.md)
