@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 诗溯 · 网站标签页图标（favicon）：单字朱印 -->
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="#9e2b22"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="4" fill="none" stroke="#f7f1e6" stroke-width="1.6" opacity="0.9"/>
+  <text x="32" y="47" font-family="'LiSu','隶书','STLiti','FZLiShu-R-GB','KaiTi','楷体',serif" font-size="42" text-anchor="middle" fill="#f7f1e6">诗</text>
+</svg>

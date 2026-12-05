@@ -62,6 +62,8 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   head: [
+    ['link', { rel: 'icon', href: '/favicon-32.png', sizes: '32x32' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#3c8772' }],
     ['meta', { name: 'keywords', content: '诗词,古诗,唐诗,宋词,元曲,诗人,文学,古典文学' }]
   ],
