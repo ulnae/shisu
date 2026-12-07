@@ -65,8 +65,10 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   head: [
-    ['link', { rel: 'icon', href: '/favicon-32.png', sizes: '32x32' }],
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    // 图标路径需带 base 前缀：部署到 GH Pages 项目站点（/shisu/）时，
+    // 若写成 /favicon.svg 会错误地请求站点根目录，导致 404。
+    ['link', { rel: 'icon', href: `${base}favicon-32.png`, sizes: '32x32' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['meta', { name: 'theme-color', content: '#3c8772' }],
     ['meta', { name: 'keywords', content: '诗词,古诗,唐诗,宋词,元曲,诗人,文学,古典文学' }],
     // 印章 Logo 为静态黑底白文，暗色模式下导航栏同为深色，需反色为白底黑文；
