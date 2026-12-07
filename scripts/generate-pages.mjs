@@ -22,6 +22,16 @@ function esc(s = '') {
   return String(s).replace(/\[/g, '\\[').replace(/\]/g, '\\]')
 }
 
+function cleanNotes(s = '') {
+  // 移除注释中的数据来源标注（如"据 chinese-poetry 数据集《全唐诗》收录（繁体原貌）"），
+  // 保留其余注释内容；数据层 source 字段仍留作溯源，仅页面不展示。
+  return String(s)
+    .replace(/据\s*chinese-poetry[^。；]*?收录(（[^）]*）)?/gi, '')
+    .replace(/[，,]\s*(?=[。；])/g, '')
+    .replace(/^[，,]\s*/, '')
+    .trim()
+}
+
 // ---------- 诗歌总览 ----------
 write(
   'docs/poetry/index.md',
@@ -137,6 +147,7 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
           return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
         })
         .join('\n')
+      const notes = cleanNotes(w.notes)
       write(
         `docs/${base}/${w.id}.md`,
         `# ${w.title}
@@ -146,11 +157,7 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 ## 原文
 
 ${lines}
-
-## 注释
-
-${esc(w.notes)}
-${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
+${notes ? `\n## 注释\n\n${esc(notes)}\n` : ''}${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
 ---
 
 [← 返回 ${p.name} 主页](./index.md) ｜ [诗人简介](./biography.md)
