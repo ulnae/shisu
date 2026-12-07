@@ -112,5 +112,16 @@ export default defineConfig({
       message: '诗溯 · 历代诗词曲',
       copyright: 'Copyright © 2026 诗溯'
     },
+
+    // giscus 评论（基于 GitHub Discussions），由主题扩展中的 Giscus 组件读取。
+    // categoryId 需在仓库开启 Discussions 后获取，填好前评论组件不会渲染。
+    giscus: {
+      repo: 'ulnae/shisu',
+      repoId: 'R_kgDOWGiqPw',
+      category: 'Announcements',
+      categoryId: '',
+      mapping: 'pathname',
+      lang: 'zh-CN'
+    }
   }
 })
