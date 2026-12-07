@@ -38,6 +38,25 @@
 | [刘克庄](/poetry/song/liu-ke-zhuang/) | 江湖诗派大宗师 | 1187 — 1269 年 | 1 篇 |
 | [陈与义](/poetry/song/chen-yu-yi/) | 简斋体 · 江西而自成一家 | 1090 — 1139 年 | 1 篇 |
 | [范仲淹](/poetry/song/fan-zhong-yan/) | 先忧后乐 · 政文双绝 | 989 — 1052 年 | 2 篇 |
+| [晏几道](/poetry/song/yan-ji-dao/) | 小山词 · 临淄公幼子 | 1038 — 1110 年 | 2 篇 |
+| [贺铸](/poetry/song/he-zhu/) | 贺梅子 · 一川烟草 | 1052 — 1125 年 | 3 篇 |
+| [岳飞](/poetry/song/yue-fei/) | 精忠报国 · 武将词人 | 1103 — 1142 年 | 2 篇 |
+| [吴文英](/poetry/song/wu-wen-ying/) | 梦窗词 · 七宝楼台 | 约 1200 — 约 1260 年 | 2 篇 |
+| [蒋捷](/poetry/song/jiang-jie/) | 宋末四大家 · 红了樱桃 | 约 1245 — 约 1305 年 | 2 篇 |
+| [朱淑真](/poetry/song/zhu-shu-zhen/) | 断肠词人 · 女性诗人 | 约 1135 — 约 1180 年 | 2 篇 |
+| [张先](/poetry/song/zhang-xian/) | 张三影 · 云破月来 | 990 — 1078 年 | 1 篇 |
+| [林逋](/poetry/song/lin-bu/) | 梅妻鹤子 · 孤山隐士 | 967 — 1028 年 | 1 篇 |
+| [梅尧臣](/poetry/song/mei-yao-chen/) | 宋诗开山祖师 · 宛陵先生 | 1002 — 1060 年 | 2 篇 |
+| [苏舜钦](/poetry/song/su-shun-qin/) | 沧浪亭主人 · 豪健诗人 | 1008 — 1048 年 | 1 篇 |
+| [李之仪](/poetry/song/li-zhi-yi/) | 姑溪居士 · 我住长江头 | 1048 — 约 1117 年 | 1 篇 |
+| [陈亮](/poetry/song/chen-liang/) | 龙川先生 · 永康学派 | 1143 — 1194 年 | 1 篇 |
+| [刘过](/poetry/song/liu-guo/) | 龙洲词 · 布衣词人 | 1154 — 1206 年 | 1 篇 |
+| [史达祖](/poetry/song/shi-da-zu/) | 梅溪词 · 咏物圣手 | 1163 — 约 1220 年 | 1 篇 |
+| [王沂孙](/poetry/song/wang-yi-sun/) | 碧山词 · 咏物寄托 | 约 1240 — 约 1290 年 | 1 篇 |
+| [张炎](/poetry/song/zhang-yan/) | 孤雁词人 · 词论大师 | 1248 — 约 1320 年 | 1 篇 |
+| [周密](/poetry/song/zhou-mi/) | 草窗词 · 江湖诗史 | 1232 — 1298 年 | 1 篇 |
+| [严蕊](/poetry/song/yan-rui/) | 台州营妓 · 不是爱风尘 | 生卒年不详 | 1 篇 |
+| [王禹偁](/poetry/song/wang-yu-cheng/) | 小畜集 · 北宋诗文革新先驱 | 954 — 1001 年 | 1 篇 |
 
 ## 选读
 

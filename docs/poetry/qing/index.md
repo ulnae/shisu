@@ -19,6 +19,14 @@
 | [高鼎](/poetry/qing/gao-ding/) | 晚清诗人 · 村居春趣 | 1828 年前后在世 | 1 篇 |
 | [查慎行](/poetry/qing/zha-shen-xing/) | 初白庵主 · 康熙诗臣 | 1650 — 1727 年 | 1 篇 |
 | [谭嗣同](/poetry/qing/tan-si-tong/) | 戊戌六君子 · 我自横刀 | 1865 — 1898 年 | 1 篇 |
+| [王士禛](/poetry/qing/wang-shi-zhen-qing/) | 神韵派盟主 · 一代正宗 | 1634 — 1711 年 | 2 篇 |
+| [朱彝尊](/poetry/qing/zhu-yi-zun/) | 浙西词派宗主 · 布衣入仕 | 1629 — 1709 年 | 1 篇 |
+| [陈维崧](/poetry/qing/chen-wei-song/) | 阳羡词派宗主 · 存词之冠 | 1625 — 1682 年 | 1 篇 |
+| [林则徐](/poetry/qing/lin-ze-xu/) | 虎门销烟 · 苟利国家 | 1785 — 1850 年 | 1 篇 |
+| [黄遵宪](/poetry/qing/huang-zun-xian/) | 诗界革命旗帜 · 我手写我口 | 1848 — 1905 年 | 1 篇 |
+| [赵翼](/poetry/qing/zhao-yi/) | 瓯北 · 各领风骚数百年 | 1727 — 1814 年 | 1 篇 |
+| [蒋士铨](/poetry/qing/jiang-shi-quan/) | 藏园九种曲 · 乾隆三大家 | 1725 — 1785 年 | 1 篇 |
+| [张惠言](/poetry/qing/zhang-hui-yan/) | 常州词派开创者 · 经学家 | 1761 — 1802 年 | 1 篇 |
 
 ## 选读
 

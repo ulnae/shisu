@@ -52,6 +52,24 @@
 | [常建](/poetry/tang/chang-jian/) | 开元进士 · 山寺禅韵 | 708 — 765 年 | 1 篇 |
 | [张九龄](/poetry/tang/zhang-jiu-ling/) | 开元名相 · 岭南第一人 | 678 — 740 年 | 1 篇 |
 | [元稹](/poetry/tang/yuan-zhen/) | 新乐府运动主将 | 779 — 831 年 | 1 篇 |
+| [卢照邻](/poetry/tang/lu-zhao-lin/) | 初唐四杰 · 幽忧之子 | 约 634 — 约 686 年 | 2 篇 |
+| [杨炯](/poetry/tang/yang-jiong/) | 初唐四杰 · 宁为百夫长 | 650 — 约 693 年 | 1 篇 |
+| [孟郊](/poetry/tang/meng-jiao/) | 郊寒岛瘦 · 苦吟诗人 | 751 — 814 年 | 2 篇 |
+| [宋之问](/poetry/tang/song-zhi-wen/) | 律诗定型者 · 一代之公 | 约 656 — 712 年 | 2 篇 |
+| [沈佺期](/poetry/tang/shen-quan-qi/) | 律诗定型者 · 沈宋并称 | 约 656 — 约 715 年 | 1 篇 |
+| [薛涛](/poetry/tang/xue-tao/) | 女校书 · 薛涛笺 | 约 768 — 832 年 | 2 篇 |
+| [鱼玄机](/poetry/tang/yu-xuan-ji/) | 女冠诗人 · 易求无价宝 | 约 844 — 约 871 年 | 2 篇 |
+| [李冶](/poetry/tang/li-ye/) | 女中诗豪 · 剑心通明 | 约 730 — 784 年 | 1 篇 |
+| [上官婉儿](/poetry/tang/shang-guan-wan-er/) | 称量天下士 · 内舍人 | 664 — 710 年 | 1 篇 |
+| [杜秋娘](/poetry/tang/du-qiu-niang/) | 金缕衣 · 润州歌妓 | 约 791 — ? 年 | 1 篇 |
+| [张祜](/poetry/tang/zhang-hu/) | 处士诗人 · 海内名士 | 约 785 — 约 849 年 | 2 篇 |
+| [钱起](/poetry/tang/qian-qi/) | 大历十才子之冠 | 约 722 — 约 780 年 | 2 篇 |
+| [司空曙](/poetry/tang/si-kong-shu/) | 大历十才子 · 云阳馆宿 | 约 720 — 约 790 年 | 1 篇 |
+| [戴叔伦](/poetry/tang/dai-shu-lun/) | 蓝田日暖 · 兰溪棹歌 | 732 — 789 年 | 2 篇 |
+| [刘叉](/poetry/tang/liu-cha/) | 任气侠士 · 偶书作者 | 生卒年不详 | 1 篇 |
+| [皮日休](/poetry/tang/pi-ri-xiu/) | 竞陵烟月 · 诗中虎 | 约 834 — 约 883 年 | 1 篇 |
+| [陆龟蒙](/poetry/tang/lu-gui-meng/) | 江湖散人 · 皮陆唱和 | ? — 约 881 年 | 1 篇 |
+| [杜荀鹤](/poetry/tang/du-xun-he/) | 九华山人 · 诗旨未能忘救物 | 846 — 904 年 | 1 篇 |
 
 ## 选读
 

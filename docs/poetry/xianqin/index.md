@@ -15,7 +15,7 @@
 | [庄姜](/poetry/xianqin/zhuang-jiang/) | 卫国夫人 · 早期女诗人 | 春秋前期人，生卒不详 | 2 篇 |
 | [许穆夫人](/poetry/xianqin/xu-mu-fu-ren/) | 中国第一位女诗人 | 约公元前 690 — 前 600 年 | 1 篇 |
 | [荆轲](/poetry/xianqin/jing-ke/) | 刺客诗人 · 易水悲歌 | ？ — 公元前 227 年 | 1 篇 |
-| [先秦歌谣](/poetry/xianqin/xian-qin-ge-yao/) | 无名氏 · 民间歌谣 | 上古 — 春秋战国 | 6 篇 |
+| [先秦歌谣](/poetry/xianqin/xian-qin-ge-yao/) | 无名氏 · 民间歌谣 | 上古 — 春秋战国 | 7 篇 |
 | [百里奚妻](/poetry/xianqin/bai-li-xi-qi/) | 春秋歌者 · 贫贱相守 | 春秋时期人，生卒不详 | 1 篇 |
 | [宁戚](/poetry/xianqin/ning-qi/) | 饭牛歌者 · 叩角自荐 | 春秋前期人，生卒不详 | 1 篇 |
 | [荀子](/poetry/xianqin/xun-zi/) | 诸子散文家 · 赋体之祖 | 约公元前 313 — 前 238 年 | 2 篇 |
@@ -27,6 +27,7 @@
 | [王褒](/poetry/xianqin/wang-bao/) | 西汉辞赋家 · 洞箫赋作者 | 西汉中期人，约公元前 84 — 前 53 年在世 | 9 篇 |
 | [刘向](/poetry/xianqin/liu-xiang/) | 西汉学者 · 楚辞辑录者 | 约公元前 77 — 前 6 年 | 9 篇 |
 | [王逸](/poetry/xianqin/wang-yi/) | 东汉学者 · 楚辞章句作者 | 东汉中期人，约公元 89 — 158 年在世 | 9 篇 |
+| [楚狂接舆](/poetry/xianqin/jie-yu/) | 佯狂避世的楚国隐者 | 生卒年不详 | 1 篇 |
 
 ## 选读
 

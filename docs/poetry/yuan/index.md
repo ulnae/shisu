@@ -19,6 +19,11 @@
 | [王冕](/poetry/yuan/wang-mian/) | 画梅大师 · 田园隐逸 | 约 1287 — 1359 年 | 1 篇 |
 | [王实甫](/poetry/yuan/wang-shi-fu/) | 西厢记作者 · 花间美人 | 约 1260 — 约 1336 年 | 1 篇 |
 | [赵孟頫](/poetry/yuan/zhao-meng-fu/) | 书画大家 · 松雪道人 | 1254 — 1322 年 | 1 篇 |
+| [元好问](/poetry/yuan/yuan-hao-wen/) | 金代文宗 · 一代宗工 | 1190 — 1257 年 | 2 篇 |
+| [萨都剌](/poetry/yuan/sa-du-la/) | 雁门才子 · 元词第一 | 约 1272 — 约 1355 年 | 2 篇 |
+| [贯云石](/poetry/yuan/guan-yun-shi/) | 酸斋 · 维吾尔德才 | 1286 — 1324 年 | 1 篇 |
+| [杨维桢](/poetry/yuan/yang-wei-zhen/) | 铁崖体 · 文坛盟主 | 1296 — 1370 年 | 1 篇 |
+| [倪瓒](/poetry/yuan/ni-zan/) | 元四家 · 云林画痴 | 1301 — 1374 年 | 1 篇 |
 
 ## 选读
 
