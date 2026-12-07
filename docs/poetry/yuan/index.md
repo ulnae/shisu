@@ -10,11 +10,15 @@
 | --- | --- | --- | --- |
 | [关汉卿](/poetry/yuan/guan-han-qing/) | 元曲四大家之首 | 约 1234 — 约 1300 年 | 2 篇 |
 | [马致远](/poetry/yuan/ma-zhi-yuan/) | 曲状元 · 秋思之祖 | 约 1250 — 1321 年后 | 2 篇 |
-| [白朴](/poetry/yuan/bai-pu/) | 元曲四大家之一 | 1226 — 约 1306 年 | 2 篇 |
+| [白朴](/poetry/yuan/bai-pu/) | 元曲四大家之一 | 1226 — 约 1306 年 | 1 篇 |
 | [张可久](/poetry/yuan/zhang-ke-jiu/) | 清丽派宗主 | 约 1270 — 约 1348 年 | 2 篇 |
+| [张养浩](/poetry/yuan/zhang-yang-hao/) | 元代名臣 · 散曲大家 | 1270 — 1329 年 | 1 篇 |
+| [睢景臣](/poetry/yuan/sui-jing-chen/) | 散曲 · 讽刺名家 | 约 1270 — 约 1330 年 | 1 篇 |
+| [乔吉](/poetry/yuan/qiao-ji/) | 散曲 · 清丽派 | 约 1280 — 1345 年 | 1 篇 |
+| [郑光祖](/poetry/yuan/zheng-guang-zu/) | 元曲四大家之一 | 约 1240 — 约 1320 年 | 1 篇 |
 
 ## 选读
 
-- **[窦娥冤 · 滚绣球（节选）](/poetry/yuan/guan-han-qing/dou-e-yuan)** —— 关汉卿：有日月朝暮悬，有鬼神掌着生死权。
+- **[窦娥冤 · 滚绣球](/poetry/yuan/guan-han-qing/dou-e-yuan)** —— 关汉卿：有日月朝暮悬，有鬼神掌著生死权，天地也，只合把清浊分辨，可怎生糊突了盗跖、颜渊？为善的受贫穷更命短，造恶的享富贵又寿延。
 - **[天净沙 · 秋思](/poetry/yuan/ma-zhi-yuan/tian-jing-sha-qiu-si)** —— 马致远：枯藤老树昏鸦，
 - **[天净沙 · 秋](/poetry/yuan/bai-pu/tian-jing-sha-qiu)** —— 白朴：孤村落日残霞，

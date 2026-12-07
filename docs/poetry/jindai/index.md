@@ -12,9 +12,13 @@
 | [鲁迅](/poetry/jindai/lu-xun/) | 民族魂 · 现代文学奠基人 | 1881 — 1936 年 | 2 篇 |
 | [徐志摩](/poetry/jindai/xu-zhi-mo/) | 新月派代表 · 浪漫诗人 | 1897 — 1931 年 | 2 篇 |
 | [戴望舒](/poetry/jindai/dai-wang-shu/) | 雨巷诗人 · 现代派代表 | 1905 — 1950 年 | 2 篇 |
+| [梁启超](/poetry/jindai/liang-qi-chao/) | 维新领袖 · 思想家 | 1873 — 1929 年 | 1 篇 |
+| [胡适](/poetry/jindai/hu-shi/) | 新文化运动领袖 · 诗人 | 1891 — 1962 年 | 1 篇 |
+| [闻一多](/poetry/jindai/wen-yi-duo/) | 新月派诗人 · 学者 | 1899 — 1946 年 | 1 篇 |
+| [艾青](/poetry/jindai/ai-qing/) | 现代诗坛泰斗 | 1910 — 1996 年 | 2 篇 |
 
 ## 选读
 
 - **[人间词话 · 治学三境界](/poetry/jindai/wang-guo-wei/ren-jian-ci-hua-jing-jie)** —— 王国维：古今之成大事业、大学问者，必经过三种之境界：
 - **[自嘲](/poetry/jindai/lu-xun/zi-chao)** —— 鲁迅：运交华盖欲何求，未敢翻身已碰头。
-- **[再别康桥（节选）](/poetry/jindai/xu-zhi-mo/zai-bie-kang-qiao)** —— 徐志摩：轻轻的我走了，
+- **[再别康桥](/poetry/jindai/xu-zhi-mo/zai-bie-kang-qiao)** —— 徐志摩：轻轻的我走了，正如我轻轻的来；

@@ -8,13 +8,17 @@
 
 | 诗人 | 称号 | 生卒 | 收录作品 |
 | --- | --- | --- | --- |
-| [纳兰性德](/poetry/qing/na-lan-xing-de/) | 清词第一 · 北宋以来一人 | 1655 — 1685 年 | 3 篇 |
+| [纳兰性德](/poetry/qing/na-lan-xing-de/) | 清词第一 · 北宋以来一人 | 1655 — 1685 年 | 7 篇 |
 | [龚自珍](/poetry/qing/gong-zi-zhen/) | 近代先驱 · 剑气箫心 | 1792 — 1841 年 | 2 篇 |
 | [曹雪芹](/poetry/qing/cao-xue-qin/) | 红楼梦作者 · 文学巨人 | 约 1715 — 约 1763 年 | 1 篇 |
 | [郑燮](/poetry/qing/zheng-xie/) | 扬州八怪之一 · 诗书画三绝 | 1693 — 1765 年 | 1 篇 |
+| [顾炎武](/poetry/qing/gu-yan-wu/) | 明末清初思想家 · 学者 | 1613 — 1682 年 | 2 篇 |
+| [吴伟业](/poetry/qing/wu-wei-ye/) | 江左三大家之一 | 1609 — 1672 年 | 1 篇 |
+| [袁枚](/poetry/qing/yuan-mei/) | 性灵派 · 诗坛盟主 | 1716 — 1797 年 | 2 篇 |
+| [黄景仁](/poetry/qing/huang-jing-ren/) | 清代诗人 · 李白再世 | 1749 — 1783 年 | 2 篇 |
 
 ## 选读
 
 - **[木兰花令 · 拟古决绝词柬友](/poetry/qing/na-lan-xing-de/mu-lan-hua-ling)** —— 纳兰性德：人生若只如初见，何事秋风悲画扇。
 - **[己亥杂诗 · 其五](/poetry/qing/gong-zi-zhen/ji-hai-za-shi)** —— 龚自珍：浩荡离愁白日斜，
-- **[葬花吟（节选）](/poetry/qing/cao-xue-qin/zang-hua-yin)** —— 曹雪芹：花谢花飞花满天，红消香断有谁怜？
+- **[葬花吟](/poetry/qing/cao-xue-qin/zang-hua-yin)** —— 曹雪芹：花謝花飛花滿天，紅消香斷有誰怜？
