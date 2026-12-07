@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import process from 'node:process'
 import { dynasties, stats, poetPath, workPath } from './data/corpus.mjs'
 
 // 顶部导航：每个朝代一个菜单项，悬浮展开该朝代全部诗人
@@ -62,7 +63,7 @@ export default defineConfig({
   title: '诗溯 · 历代诗词曲',
   description: `收录${stats.dynastyCount}个朝代、${stats.poetCount}位诗人、${stats.workCount}篇诗词曲作品，按朝代与作者系统整理。`,
   lang: 'zh-CN',
-  lastUpdated: true,
+  lastUpdated: false,
   cleanUrls: true,
   head: [
     // 图标路径需带 base 前缀：部署到 GH Pages 项目站点（/shisu/）时，
@@ -111,7 +112,6 @@ export default defineConfig({
       message: '诗溯 · 历代诗词曲',
       copyright: 'Copyright © 2026 诗溯'
     },
-    editLink: false,
     socialLinks: []
   }
 })
