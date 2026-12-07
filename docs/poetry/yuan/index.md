@@ -12,10 +12,13 @@
 | [马致远](/poetry/yuan/ma-zhi-yuan/) | 曲状元 · 秋思之祖 | 约 1250 — 1321 年后 | 2 篇 |
 | [白朴](/poetry/yuan/bai-pu/) | 元曲四大家之一 | 1226 — 约 1306 年 | 1 篇 |
 | [张可久](/poetry/yuan/zhang-ke-jiu/) | 清丽派宗主 | 约 1270 — 约 1348 年 | 2 篇 |
-| [张养浩](/poetry/yuan/zhang-yang-hao/) | 元代名臣 · 散曲大家 | 1270 — 1329 年 | 1 篇 |
+| [张养浩](/poetry/yuan/zhang-yang-hao/) | 元代名臣 · 散曲大家 | 1270 — 1329 年 | 2 篇 |
 | [睢景臣](/poetry/yuan/sui-jing-chen/) | 散曲 · 讽刺名家 | 约 1270 — 约 1330 年 | 1 篇 |
 | [乔吉](/poetry/yuan/qiao-ji/) | 散曲 · 清丽派 | 约 1280 — 1345 年 | 1 篇 |
 | [郑光祖](/poetry/yuan/zheng-guang-zu/) | 元曲四大家之一 | 约 1240 — 约 1320 年 | 1 篇 |
+| [王冕](/poetry/yuan/wang-mian/) | 画梅大师 · 田园隐逸 | 约 1287 — 1359 年 | 1 篇 |
+| [王实甫](/poetry/yuan/wang-shi-fu/) | 西厢记作者 · 花间美人 | 约 1260 — 约 1336 年 | 1 篇 |
+| [赵孟頫](/poetry/yuan/zhao-meng-fu/) | 书画大家 · 松雪道人 | 1254 — 1322 年 | 1 篇 |
 
 ## 选读
 

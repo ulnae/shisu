@@ -13,13 +13,13 @@
 | [刘彻](/poetry/hanwei/liu-che/) | 汉武帝 · 帝王词人 | 前 156 — 前 87 年 | 1 篇 |
 | [李延年](/poetry/hanwei/li-yan-nian/) | 汉宫乐官 · 一歌倾国 | ？ — 约前 90 年 | 1 篇 |
 | [班婕妤](/poetry/hanwei/ban-jie-yu/) | 汉成帝妃 · 宫怨诗之祖 | 约前 48 — 前 2 年 | 1 篇 |
-| [汉乐府](/poetry/hanwei/han-yue-fu/) | 民间歌谣 · 乐府双璧之源 | 西汉 — 东汉 | 6 篇 |
+| [汉乐府](/poetry/hanwei/han-yue-fu/) | 民间歌谣 · 乐府双璧之源 | 西汉 — 东汉 | 7 篇 |
 | [古诗十九首](/poetry/hanwei/gu-shi-shi-jiu-shou/) | 无名氏杰作 · 千古五言之祖 | 东汉末 | 6 篇 |
 | [曹操](/poetry/hanwei/cao-cao/) | 魏武帝 · 建安文学领袖 | 155 — 220 年 | 26 篇 |
 | [曹丕](/poetry/hanwei/cao-pi/) | 魏文帝 · 典论开批评之先 | 187 — 226 年 | 1 篇 |
 | [王粲](/poetry/hanwei/wang-can/) | 建安七子之冠冕 | 177 — 217 年 | 2 篇 |
 | [蔡文姬](/poetry/hanwei/cai-wen-ji/) | 一代才女 · 悲愤著史 | 约 177 — ？ | 1 篇 |
-| [曹植](/poetry/hanwei/cao-zhi/) | 陈思王 · 建安之杰 | 192 — 232 年 | 3 篇 |
+| [曹植](/poetry/hanwei/cao-zhi/) | 陈思王 · 建安之杰 | 192 — 232 年 | 5 篇 |
 | [阮籍](/poetry/hanwei/ruan-ji/) | 竹林名士 · 咏怀之祖 | 210 — 263 年 | 2 篇 |
 | [嵇康](/poetry/hanwei/ji-kang/) | 竹林之魂 · 广陵散绝 | 223 — 262 年 | 1 篇 |
 | [左思](/poetry/hanwei/zuo-si/) | 太康之英 · 洛阳纸贵 | 约 250 — 约 305 年 | 2 篇 |
@@ -32,6 +32,9 @@
 | [鲍照](/poetry/hanwei/bao-zhao/) | 七言歌行先驱 · 俊逸鲍参军 | 约 414 — 466 年 | 2 篇 |
 | [谢朓](/poetry/hanwei/xie-tiao/) | 小谢 · 永明体大家 | 464 — 499 年 | 2 篇 |
 | [庾信](/poetry/hanwei/yu-xin/) | 南北朝文学的收束者 | 513 — 581 年 | 2 篇 |
+| [刘桢](/poetry/hanwei/liu-zhen/) | 建安七子 · 有逸气 | ？ — 217 年 | 1 篇 |
+| [北朝民歌](/poetry/hanwei/bei-chao-min-ge/) | 马上胡音 · 铿锵质朴 | 南北朝时期 | 2 篇 |
+| [南朝民歌](/poetry/hanwei/nan-chao-min-ge/) | 吴声西曲 · 清丽缠绵 | 南北朝时期 | 1 篇 |
 
 ## 选读
 

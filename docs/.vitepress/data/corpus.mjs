@@ -12,6 +12,7 @@
 import xianqin from './dynasties/xianqin.mjs'
 import hanwei from './dynasties/hanwei.mjs'
 import tang from './dynasties/tang.mjs'
+import wudai from './dynasties/wudai.mjs'
 import song from './dynasties/song.mjs'
 import yuan from './dynasties/yuan.mjs'
 import ming from './dynasties/ming.mjs'
@@ -23,6 +24,7 @@ export const dynasties = [
   xianqin,
   hanwei,
   tang,
+  wudai,
   song,
   yuan,
   ming,

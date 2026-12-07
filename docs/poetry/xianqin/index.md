@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | [屈原](/poetry/xianqin/qu-yuan/) | 楚辞之祖 · 骚体奠基人 | 约公元前 340 — 前 278 年 | 25 篇 |
 | [宋玉](/poetry/xianqin/song-yu/) | 楚辞殿军 · 悲秋之祖 | 约公元前 298 — 前 222 年 | 7 篇 |
-| [《诗经》佚名](/poetry/xianqin/shi-jing-yi-min/) | 集体创作者 · 风雅颂 | 西周初年 — 春秋中叶 | 299 篇 |
+| [《诗经》佚名](/poetry/xianqin/shi-jing-yi-min/) | 集体创作者 · 风雅颂 | 西周初年 — 春秋中叶 | 300 篇 |
 | [尹吉甫](/poetry/xianqin/yin-ji-fu/) | 西周名臣 · 最早署名的诗人 | 西周晚期人，生卒不详 | 2 篇 |
 | [庄姜](/poetry/xianqin/zhuang-jiang/) | 卫国夫人 · 早期女诗人 | 春秋前期人，生卒不详 | 2 篇 |
 | [许穆夫人](/poetry/xianqin/xu-mu-fu-ren/) | 中国第一位女诗人 | 约公元前 690 — 前 600 年 | 1 篇 |

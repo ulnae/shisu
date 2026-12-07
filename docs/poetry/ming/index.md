@@ -10,12 +10,13 @@
 | --- | --- | --- | --- |
 | [于谦](/poetry/ming/yu-qian/) | 民族英雄 · 西湖三杰之一 | 1398 — 1457 年 | 2 篇 |
 | [杨慎](/poetry/ming/yang-shen/) | 明代第一博学 · 升庵先生 | 1488 — 1559 年 | 1 篇 |
-| [唐寅](/poetry/ming/tang-yin/) | 江南第一风流才子 | 1470 — 1524 年 | 2 篇 |
+| [唐寅](/poetry/ming/tang-yin/) | 江南第一风流才子 | 1470 — 1524 年 | 3 篇 |
 | [汤显祖](/poetry/ming/tang-xian-zu/) | 东方莎士比亚 · 临川四梦 | 1550 — 1616 年 | 2 篇 |
 | [高启](/poetry/ming/gao-qi/) | 明初诗人 · 吴中四杰之一 | 1336 — 1374 年 | 1 篇 |
 | [王守仁](/poetry/ming/wang-shou-ren/) | 心学宗师 · 思想家 | 1472 — 1529 年 | 1 篇 |
 | [袁宏道](/poetry/ming/yuan-hong-dao/) | 公安派 · 性灵说 | 1568 — 1610 年 | 1 篇 |
 | [夏完淳](/poetry/ming/xia-wan-chun/) | 少年抗清英雄 · 诗人 | 1631 — 1647 年 | 1 篇 |
+| [王磐](/poetry/ming/wang-pan/) | 西楼散曲 · 讽刺妙手 | 约 1470 — 1530 年 | 1 篇 |
 
 ## 选读
 

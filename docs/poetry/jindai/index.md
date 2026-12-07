@@ -16,6 +16,8 @@
 | [胡适](/poetry/jindai/hu-shi/) | 新文化运动领袖 · 诗人 | 1891 — 1962 年 | 1 篇 |
 | [闻一多](/poetry/jindai/wen-yi-duo/) | 新月派诗人 · 学者 | 1899 — 1946 年 | 1 篇 |
 | [艾青](/poetry/jindai/ai-qing/) | 现代诗坛泰斗 | 1910 — 1996 年 | 2 篇 |
+| [毛泽东](/poetry/jindai/mao-ze-dong/) | 开国领袖 · 旧体诗词大家 | 1893 — 1976 年 | 4 篇 |
+| [秋瑾](/poetry/jindai/qiu-jin/) | 鉴湖女侠 · 鉴湖女侠 | 1875 — 1907 年 | 1 篇 |
 
 ## 选读
 
