@@ -114,12 +114,12 @@ export default defineConfig({
     },
 
     // giscus 评论（基于 GitHub Discussions），由主题扩展中的 Giscus 组件读取。
-    // categoryId 需在仓库开启 Discussions 后获取，填好前评论组件不会渲染。
+    // repoId/categoryId 已通过 giscus.app API 获取。
     giscus: {
       repo: 'ulnae/shisu',
       repoId: 'R_kgDOWGiqPw',
-      category: 'Announcements',
-      categoryId: '',
+      category: 'General',
+      categoryId: 'DIC_kwDOWGiqP84DM3dV',
       mapping: 'pathname',
       lang: 'zh-CN'
     }
