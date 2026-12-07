@@ -112,6 +112,5 @@ export default defineConfig({
       message: '诗溯 · 历代诗词曲',
       copyright: 'Copyright © 2026 诗溯'
     },
-    socialLinks: []
   }
 })
