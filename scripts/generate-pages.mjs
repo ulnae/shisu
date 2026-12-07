@@ -127,8 +127,15 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 
     // 作品详情页
     for (const w of p.works) {
+      // 原文逐行渲染：非空行加行尾两空格形成 Markdown 硬换行（<br>），
+      // 空行（text 中的 ''）保留为独立 '>' 以产生段落分隔。
+      // 仅在紧邻下一行非空时追加硬换行，避免段尾多出空行。
       const lines = w.text
-        .map((line) => (line ? `> ${esc(line)}` : '>'))
+        .map((line, i, arr) => {
+          if (!line) return '>'
+          const nextIsLine = Boolean(arr[i + 1])
+          return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
+        })
         .join('\n')
       write(
         `docs/${base}/${w.id}.md`,
