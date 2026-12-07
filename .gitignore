@@ -24,3 +24,6 @@ raw-data/
 .idea/
 .vscode/
 Thumbs.db
+
+# 抓取临时数据
+.tmp_fetch/
