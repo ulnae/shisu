@@ -8,6 +8,9 @@ node_modules/
 docs/.vitepress/dist/
 docs/.vitepress/dist_*/
 docs/.vitepress/cache/
+docs/.vitepress/.temp*/
+docs/.vitepress/.cache*/
+docs/.vitepress/.vitepress/
 
 # 无用空目录
 raw-data/

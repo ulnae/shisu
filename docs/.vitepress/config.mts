@@ -55,6 +55,9 @@ const base =
     : '/'
 
 export default defineConfig({
+  // 构建缓存目录：可用 VP_CACHE_DIR 环境变量指向全新目录，
+  // 避免 VitePress 启动时批量清理旧缓存触发本机安全删除钩子拦截
+  cacheDir: process.env.VP_CACHE_DIR || undefined,
   base,
   title: '诗溯 · 历代诗词曲',
   description: `收录${stats.dynastyCount}个朝代、${stats.poetCount}位诗人、${stats.workCount}篇诗词曲作品，按朝代与作者系统整理。`,
