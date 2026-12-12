@@ -1,6 +1,6 @@
 # 唐
 
-> 詩唐盛世，萬丈光芒
+> 诗唐盛世，万丈光芒
 
 唐代是诗歌的黄金时代。《全唐诗》收录诗人两千余家、作品近五万首，题材之广、体裁之备、名家之众，前无古人后无来者。从李白的飘逸到杜甫的沉郁，从王维的空灵到白居易的通俗，从李商隐的朦胧到杜牧的俊爽——中国诗歌的所有可能性，在这里同时绽放。
 
@@ -15,17 +15,17 @@
 | [李商隐](/poetry/tang/li-shang-yin/) | 朦胧诗宗 · 无题圣手 | 约 813 — 858 年 | 10 篇 |
 | [杜牧](/poetry/tang/du-mu/) | 小杜 · 江南才子 | 803 — 约 852 年 | 10 篇 |
 | [王勃](/poetry/tang/wang-bo/) | 初唐四杰之首 | 约 650 — 676 年 | 3 篇 |
-| [賀知章](/poetry/tang/he-zhi-zhang/) | 饮中八仙之首 | 约 659 — 744 年 | 3 篇 |
-| [張若虛](/poetry/tang/zhang-ruo-xu/) | 孤篇横绝 · 吴中四士 | 约 660 — 约 720 年 | 1 篇 |
-| [王昌齡](/poetry/tang/wang-chang-ling/) | 七绝圣手 · 诗家夫子 | ? — 约 757 年 | 6 篇 |
+| [贺知章](/poetry/tang/he-zhi-zhang/) | 饮中八仙之首 | 约 659 — 744 年 | 3 篇 |
+| [张若虚](/poetry/tang/zhang-ruo-xu/) | 孤篇横绝 · 吴中四士 | 约 660 — 约 720 年 | 1 篇 |
+| [王昌龄](/poetry/tang/wang-chang-ling/) | 七绝圣手 · 诗家夫子 | ? — 约 757 年 | 6 篇 |
 | [孟浩然](/poetry/tang/meng-hao-ran/) | 山水田园第一人 | 689 — 740 年 | 6 篇 |
-| [高適](/poetry/tang/gao-shi/) | 诗人之达者 | 704 — 765 年 | 3 篇 |
-| [岑參](/poetry/tang/cen-shen/) | 边塞奇才 | 约 715 — 770 年 | 5 篇 |
-| [韋應物](/poetry/tang/wei-ying-wu/) | 韦苏州 · 冲淡闲远 | 737 — 约 792 年 | 4 篇 |
-| [劉禹錫](/poetry/tang/liu-yu-xi/) | 诗豪 | 772 — 842 年 | 9 篇 |
-| [韓愈](/poetry/tang/han-yu/) | 文起八代之衰 | 768 — 824 年 | 5 篇 |
+| [高适](/poetry/tang/gao-shi/) | 诗人之达者 | 704 — 765 年 | 3 篇 |
+| [岑参](/poetry/tang/cen-shen/) | 边塞奇才 | 约 715 — 770 年 | 5 篇 |
+| [韦应物](/poetry/tang/wei-ying-wu/) | 韦苏州 · 冲淡闲远 | 737 — 约 792 年 | 4 篇 |
+| [刘禹锡](/poetry/tang/liu-yu-xi/) | 诗豪 | 772 — 842 年 | 9 篇 |
+| [韩愈](/poetry/tang/han-yu/) | 文起八代之衰 | 768 — 824 年 | 5 篇 |
 | [柳宗元](/poetry/tang/liu-zong-yuan/) | 唐宋八大家 · 峻洁清峭 | 773 — 819 年 | 4 篇 |
-| [溫庭筠](/poetry/tang/wen-ting-yun/) | 花间鼻祖 · 温李 | 约 812 — 866 年 | 6 篇 |
+| [温庭筠](/poetry/tang/wen-ting-yun/) | 花间鼻祖 · 温李 | 约 812 — 866 年 | 6 篇 |
 | [骆宾王](/poetry/tang/luo-bin-wang/) | 初唐四杰 · 七岁咏鹅 | 约 626 — 687 年 | 1 篇 |
 | [李绅](/poetry/tang/li-shen/) | 悯农诗人 · 新乐府参与者 | 772 — 846 年 | 2 篇 |
 | [李峤](/poetry/tang/li-qiao/) | 武周宰相 · 宫廷咏物名家 | 645 — 714 年 | 1 篇 |

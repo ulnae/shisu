@@ -32,4 +32,4 @@
 
 - **[木兰花令 · 拟古决绝词柬友](/poetry/qing/na-lan-xing-de/mu-lan-hua-ling)** —— 纳兰性德：人生若只如初见，何事秋风悲画扇。
 - **[己亥杂诗 · 其五](/poetry/qing/gong-zi-zhen/ji-hai-za-shi)** —— 龚自珍：浩荡离愁白日斜，
-- **[葬花吟](/poetry/qing/cao-xue-qin/zang-hua-yin)** —— 曹雪芹：花謝花飛花滿天，紅消香斷有誰怜？
+- **[葬花吟](/poetry/qing/cao-xue-qin/zang-hua-yin)** —— 曹雪芹：花谢花飞花满天，红消香断有谁怜？

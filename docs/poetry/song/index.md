@@ -14,12 +14,12 @@
 | [陆游](/poetry/song/lu-you/) | 放翁 · 高产诗人 | 1125 — 1210 年 | 16 篇 |
 | [柳永](/poetry/song/liu-yong/) | 词坛革新者 · 慢词大家 | 约 984 — 1053 年 | 4 篇 |
 | [王安石](/poetry/song/wang-an-shi/) | 唐宋八大家 · 变法宰相 | 1021 — 1086 年 | 7 篇 |
-| [歐陽修](/poetry/song/ou-yang-xiu/) | 北宋文坛领袖 | 1007 — 1072 年 | 8 篇 |
+| [欧阳修](/poetry/song/ou-yang-xiu/) | 北宋文坛领袖 | 1007 — 1072 年 | 8 篇 |
 | [晏殊](/poetry/song/yan-shu/) | 太平宰相 · 婉约开山 | 991 — 1055 年 | 4 篇 |
-| [秦觀](/poetry/song/qin-guan/) | 婉约之宗 · 古之伤心人 | 1049 — 1100 年 | 5 篇 |
+| [秦观](/poetry/song/qin-guan/) | 婉约之宗 · 古之伤心人 | 1049 — 1100 年 | 5 篇 |
 | [周邦彦](/poetry/song/zhou-bang-yan/) | 北宋词的集大成者 | 1056 — 1121 年 | 4 篇 |
-| [黄庭堅](/poetry/song/huang-ting-jian/) | 江西诗派开山之祖 | 1045 — 1105 年 | 4 篇 |
-| [楊萬里](/poetry/song/yang-wan-li/) | 中兴四大诗人 · 诚斋体 | 1127 — 1206 年 | 5 篇 |
+| [黄庭坚](/poetry/song/huang-ting-jian/) | 江西诗派开山之祖 | 1045 — 1105 年 | 4 篇 |
+| [杨万里](/poetry/song/yang-wan-li/) | 中兴四大诗人 · 诚斋体 | 1127 — 1206 年 | 5 篇 |
 | [范成大](/poetry/song/fan-cheng-da/) | 中兴四大诗人 · 田园集大成 | 1126 — 1193 年 | 4 篇 |
 | [姜夔](/poetry/song/jiang-kui/) | 清空骚雅 · 白石词 | 约 1155 — 1221 年 | 3 篇 |
 | [文天祥](/poetry/song/wen-tian-xiang/) | 状元宰相 · 丹心汗青 | 1236 — 1283 年 | 4 篇 |
